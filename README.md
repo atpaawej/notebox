@@ -15,10 +15,14 @@ A local-first, dark-only Apple Notes alternative distributed as an npm package (
 
 ## CLI
 
-Launch the local web UI:
+Launch the local web UI (starts with a system tray icon and prompts once to enable login auto-start):
 
 ```bash
-notebox          # or: notebox open [--port <port>] [--no-open]
+notebox                         # Start server + tray, prompt for auto-start, & open Web UI
+notebox open --no-tray          # Run without a system tray icon
+notebox autostart enable        # Auto-start Notebox in the system tray on login
+notebox autostart disable       # Remove login auto-start
+notebox autostart status        # Check auto-start status
 ```
 
 Manage notes, folders, tags, attachments, and trash (all subcommands support `--json`, `--dir` / `NOTEBOX_DIR`, and stdin `-` for note body):

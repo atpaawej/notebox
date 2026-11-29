@@ -31,6 +31,10 @@ Default triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`
 
 Single-context layout (`GLOSSARY.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
 
+### UI Components
+
+We should use only `shadcn/ui` components (`bunx --bun shadcn@latest add <component>`) for all UI elements. Never use any other component library (no HeroUI, etc.) and never hand-roll a UI component when a shadcn component exists. Always check https://ui.shadcn.com/docs/components first.
+
 ### Grilling
 
 Ask 1 question at a time while grilling, and never use the `ask_question` tool.

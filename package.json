@@ -1,0 +1,101 @@
+{
+  "name": "notebox",
+  "version": "0.1.0",
+  "description": "Local-first, dark-only Apple Notes alternative with an agent-friendly CLI and SKILL.md",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atpaawej/notebox.git"
+  },
+  "homepage": "https://github.com/atpaawej/notebox#readme",
+  "bugs": {
+    "url": "https://github.com/atpaawej/notebox/issues"
+  },
+  "keywords": [
+    "notes",
+    "markdown",
+    "apple-notes",
+    "local-first",
+    "sqlite",
+    "fts5",
+    "cli",
+    "ai-agent"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "bin": {
+    "notebox": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "scripts": {
+    "build": "tsup && vite build",
+    "dev": "sh -c 'trap \"kill 0\" INT TERM EXIT; bun --watch src/cli/index.ts open --no-open & vite & wait'",
+    "dev:server": "bun --watch src/cli/index.ts open --no-open",
+    "dev:web": "vite",
+    "check": "tsc --noEmit && biome check .",
+    "test": "vitest run",
+    "lint:fix": "biome check --write .",
+    "prepublishOnly": "bun run check && bun run test && bun run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.0",
+    "@hono/node-server": "^1.14.1",
+    "@tiptap/extension-image": "^3.35.0",
+    "@tiptap/extension-link": "^3.35.0",
+    "@tiptap/extension-placeholder": "^3.35.0",
+    "@tiptap/extension-table": "^3.35.0",
+    "@tiptap/extension-task-item": "^3.35.0",
+    "@tiptap/extension-task-list": "^3.35.0",
+    "@tiptap/extension-underline": "^3.35.0",
+    "@tiptap/markdown": "^3.35.0",
+    "@tiptap/pm": "^3.35.0",
+    "@tiptap/react": "^3.35.0",
+    "@tiptap/starter-kit": "^3.35.0",
+    "better-sqlite3": "^13.2.0",
+    "chokidar": "^6.0.0",
+    "class-variance-authority": "^0.7.1",
+    "cmdk": "^1.1.1",
+    "cn": "^0.5.2",
+    "commander": "^13.1.0",
+    "gray-matter": "^4.0.3",
+    "hono": "^4.7.6",
+    "lucide-react": "^1.81.0",
+    "next-themes": "^0.4.6",
+    "radix-ui": "^1.8.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-resizable-panels": "^4.24.3",
+    "sonner": "^2.0.8",
+    "tailwind-variants": "^4.1.0",
+    "tw-animate-css": "^1.4.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "shadcn": "^4.23.1",
+    "tailwindcss": "^4.3.5",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  },
+  "optionalDependencies": {
+    "systray2": "^2.1.4"
+  }
+}

@@ -82,10 +82,10 @@ Organized around deep modules with no hypothetical abstractions:
 
 ### Visual & Layout (Dark-Only)
 - **Layout:** Classic Apple Notes 3-pane layout with responsive collapse on narrow viewports:
-  1. **Left Sidebar (collapsible, translucent `#242426` with `backdrop-filter: blur(20px)`):** All Notes, Tags, nested Folders tree, and Trash.
-  2. **Middle Note List:** Instant search bar, Pinned section above chronological notes (title, 1–2 line snippet, relative date, tag/attachment indicators).
+  1. **Left Sidebar (collapsible, translucent `#212123` with `backdrop-filter: blur(20px)`):** All Notes, Tags, nested Folders tree, and Trash.
+  2. **Middle Note List (`#252528`):** Instant search bar, Pinned section above chronological notes (title, 1–2 line snippet, relative date, tag/attachment indicators).
   3. **Right Editor Pane (`#1C1C1E`):** Distraction-free TipTap WYSIWYG editor with action bar (Pin, Tags, Attach, Delete/Restore), formatting toolbar, clickable checklists, inline images, and the external-edit banner.
-- **Palette:** Deep charcoal editor (`#1C1C1E`), elevated translucent sidebar (`#242426`), off-white ink (`#F2F2F7`), muted secondary (`#98989D`), hairline dividers (`rgba(255, 255, 255, 0.08)`), warm amber accent (`#F2B84B`).
+- **Palette (macOS Apple Notes Dark Mode):** Deep charcoal editor (`#1C1C1E`), elevated note list (`#252528`), translucent sidebar (`#212123`), crisp white/off-white ink (`#FFFFFF` / `#F2F2F7`), muted secondary (`#8E8E93` / `#98989D`), hairline dividers (`rgba(255, 255, 255, 0.08)`), and macOS System Blue (`#0A84FF`) for active selections, primary actions, links, and checklist states. See [0004-apple-dark-system-blue-theme.md](./adr/0004-apple-dark-system-blue-theme.md).
 
 ### Typography
 - **Typeface:** Native system font stack (`-apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif`) for optical sizing and zero-latency rendering; `ui-monospace` for code blocks.
